@@ -1,0 +1,25 @@
+<form [formGroup]="form">
+    <div>
+        <label for="name">Name:</label>
+        <input type="text" formControlName="name" placeholder="Name">
+    </div>
+    <div>
+        <label for="description">Description:</label>
+        <input type="text" formControlName="description" placeholder="Description">
+    </div>
+    <div>
+        <label for="location">Location:</label>
+        <input type="text" formControlName="location" placeholder="Location">
+    </div>
+    <div>
+        <label for="phoneNumber">Phone Number:</label>
+        <input type="text" formControlName="phoneNumber" placeholder="Phone Number">
+    </div>
+    <!-- <div>
+        <input type="file" accept="image/*" (change)="onFileSelected($event)">
+
+        <img *ngIf="imagePreview" [src]="imagePreview" alt="Preview" width="100">
+    </div> -->
+</form>
+
+<button (click)="onSubmit()">Submit</button>
