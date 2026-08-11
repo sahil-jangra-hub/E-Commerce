@@ -5,26 +5,26 @@
     "version": "1.0"
   },
   "paths": {
-    "/Create": {
+    "/api/Hotel": {
       "post": {
         "tags": [
-          "Create"
+          "Hotel"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelDetailsDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelDetailsDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelDetailsDto"
               }
             }
           }
@@ -34,97 +34,28 @@
             "description": "OK"
           }
         }
-      },
-      "delete": {
-        "tags": [
-          "Create"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "query",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
       }
     },
-    "/Create/{id}": {
-      "get": {
+    "/api/HotelCategories": {
+      "post": {
         "tags": [
-          "Create"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/ECommerceData"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ECommerceData"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ECommerceData"
-                }
-              }
-            }
-          }
-        }
-      },
-      "put": {
-        "tags": [
-          "Create"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
+          "HotelCategories"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelCategoriesDto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelCategoriesDto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/ECommerceData"
+                "$ref": "#/components/schemas/HotelCategoriesDto"
               }
             }
           }
@@ -139,28 +70,53 @@
   },
   "components": {
     "schemas": {
-      "ECommerceData": {
+      "HotelCategoriesDto": {
         "type": "object",
         "properties": {
           "id": {
+            "type": "string",
+            "nullable": true
+          },
+          "roomCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "bedType": {
+            "type": "string",
+            "nullable": true
+          },
+          "price": {
             "type": "integer",
             "format": "int32"
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          },
+          "hotelId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HotelDetailsDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "nullable": true
           },
           "name": {
             "type": "string",
             "nullable": true
           },
-          "description": {
+          "discription": {
             "type": "string",
             "nullable": true
-          },
-          "price": {
-            "type": "number",
-            "format": "double"
-          },
-          "rating": {
-            "type": "integer",
-            "format": "int32"
           },
           "location": {
             "type": "string",
@@ -168,7 +124,15 @@
           },
           "phone_Number": {
             "type": "integer",
-            "format": "int32"
+            "format": "int64"
+          },
+          "jsonImage": {
+            "type": "string",
+            "nullable": true
+          },
+          "address": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false

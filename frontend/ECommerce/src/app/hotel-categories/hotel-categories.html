@@ -1,0 +1,31 @@
+<form [formGroup]="hotelCategories">
+    <div>
+        <select formControlName="roomCategory">
+            @for (category of roomCategoryList; track category.name)
+            {
+                <option [ngValue]="category.name">{{ category.name }}</option>
+            }
+        </select>
+    </div>
+    <div>
+        <select formControlName="bedType">
+            @for (bed of bedTypeList; track bed.name)
+            {
+                <option [ngValue]="bed.name">{{ bed.name }}</option>
+            }
+        </select>
+    </div>
+
+   <div formArrayName="amenities">
+        <label *ngFor="let amenity of amenitiesList; let i = index">
+            <input type="checkbox" [formControlName]="i">
+            {{ amenity.name }}
+        </label>
+    </div>
+
+    <div>
+        <input type="number" formControlName="price" placeholder="Price">
+    </div>
+</form>
+
+<button (click)="onSubmit()">Submit</button>
