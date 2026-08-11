@@ -18,16 +18,26 @@ export class HotelDetails {
     private hotelService: HotlDetailService, private route: Router) {}
 
   form = new FormGroup({
-    id: new FormControl(0),
+    Id: new FormControl('0'),
     name: new FormControl(''),
-    description: new FormControl(''),
+    discription: new FormControl(''),
     location: new FormControl(''),
-    phoneNumber: new FormControl(''),
-    image: new FormControl(''),
+    phone_Number: new FormControl(''),
+    jsonImage: new FormControl('check'),
+    address: new FormControl(''),
   });
 
-  onSubmit(): void{
-    this.route.navigate(['/hotel-categories']);
+  async onSubmit(): Promise<void>{
+    this.hotelService.saveHotelDetails(this.form.value).subscribe({
+      next: (response) => {
+        console.log('Hotel details saved successfully', response);
+        this.route.navigate(['/hotel-categories']);
+      },
+      error: (error) => {
+        console.error('Error saving hotel details:', error);
+      }
+    })
+
   }
 
   onFileSelected(event: Event): void {
@@ -41,7 +51,7 @@ export class HotelDetails {
         this.ngZone.run(() => {
           const previewUrl = reader.result as string;
           this.imagePreview = previewUrl;
-          this.form.patchValue({ image: previewUrl });
+          this.form.patchValue({ jsonImage: previewUrl });
           this.cdr.detectChanges();
         });
       };

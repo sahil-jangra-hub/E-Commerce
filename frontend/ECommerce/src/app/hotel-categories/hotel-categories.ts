@@ -2,6 +2,9 @@ import { Component } from '@angular/core';
 import { FormArray, FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { AmenitiesList, bedType, roomCategory } from './room-category-details';
 import { CommonModule } from '@angular/common';
+import { HotelCategoriesService } from './hotel-categories.service';
+import { HotelDetails } from '../hotel-details/hotel-details';
+import { HotlDetailService } from '../hotel-details/hotl-detail.services';
 
 @Component({
   selector: 'app-hotel-categories',
@@ -15,20 +18,20 @@ export class HotelCategories {
   amenitiesList = AmenitiesList;
 
   hotelCategories: FormGroup = new FormGroup({
-    RoomCategory: new FormControl(roomCategory),
-    BedType: new FormControl(bedType),
-    Amenities: new FormArray([]),
-    Price: new FormControl(0),
+    roomCategory: new FormControl(roomCategory),
+    bedType: new FormControl(bedType),
+    amenities: new FormArray([]),
+    price: new FormControl(0),
   });
 
-  constructor() {
+  constructor(private hotelCategoriesService: HotelCategoriesService, private hotelDetails: HotlDetailService) {
     this.amenitiesList.forEach(() => {
-      (this.hotelCategories.get('Amenities') as FormArray).push(new FormControl(false));
+      (this.hotelCategories.get('amenities') as FormArray).push(new FormControl(false));
     });
   }
 
   get amenitiesControls() {
-    return this.hotelCategories.get('Amenities') as FormArray;
+    return this.hotelCategories.get('amenities') as FormArray;
   }
 
   onSubmit(): void {
@@ -37,10 +40,20 @@ export class HotelCategories {
       .filter(Boolean);
 
     const payload = {
+      id: '0',
       ...this.hotelCategories.value,
-      Amenities: selectedAmenities,
+      amenities: selectedAmenities,
+      hotelId: this.hotelDetails.hotelID,
     };
-    console.log('Form submitted with payload:', payload);
+
+    this.hotelCategoriesService.saveHotelCategories(payload).subscribe({
+      next: (response) => {
+        console.log('Form submitted with payload:', payload);
+      },
+      error: (error) => {
+        console.error('Error submitting form:', error);
+      }
+    });
 
   }
 }

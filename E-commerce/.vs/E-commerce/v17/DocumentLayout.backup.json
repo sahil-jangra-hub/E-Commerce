@@ -3,36 +3,100 @@
   "WorkspaceRootPath": "D:\\E-commerce\\E-commerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\controllers\\createcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\controllers\\createcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\repositories\\hotelcategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\repositories\\hotelcategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E-commerce\\E-commerce\\E-commerce\\Migrations\\20260618031930_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:E-commerce\\Migrations\\20260618031930_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\services\\hotelcategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\services\\hotelcategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\core\\e-commercemanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\core\\e-commercemanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\002_createhotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\002_createhotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\e-commercedto\\ecommercedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\e-commercedto\\ecommercedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\004_savehotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\004_savehotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\001_createhoteltable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\001_createhoteltable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\interfaces\\ihotelcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\interfaces\\ihotelcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\controllers\\hotelcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\controllers\\hotelcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\dto\u0027s\\hotelcategoriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\dto\u0027s\\hotelcategoriesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\repositories\\hoteldetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\repositories\\hoteldetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\interfaces\\ihoteldetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\interfaces\\ihoteldetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\003_savehoteldetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\003_savehoteldetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\e-commerce.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\e-commerce.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\dto\u0027s\\hoteldetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\dto\u0027s\\hoteldetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\services\\hoteldetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\services\\hoteldetailsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\e-commerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\e-commerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\interfaces\\ihoteldetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\interfaces\\ihoteldetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\004_savehotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\004_savehotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\002_createhotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\002_createhotelcategories.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\001_createhoteltable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\001_createhoteltable.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|d:\\e-commerce\\e-commerce\\e-commerce\\scripts\\003_savehoteldetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{3C91D7DC-5021-4A16-BB07-710650412D37}|E-commerce\\E-commerce.csproj|solutionrelative:e-commerce\\scripts\\003_savehoteldetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -41,112 +105,263 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
+          "DockedWidth": 178,
           "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "20260618031930_InitialCreate.cs",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Migrations\\20260618031930_InitialCreate.cs",
-              "RelativeDocumentMoniker": "E-commerce\\Migrations\\20260618031930_InitialCreate.cs",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Migrations\\20260618031930_InitialCreate.cs",
-              "RelativeToolTip": "E-commerce\\Migrations\\20260618031930_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABWAAAAAAAAAA==",
+              "Title": "HotelCategoriesService.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Services\\HotelCategoriesService.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Services\\HotelCategoriesService.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Services\\HotelCategoriesService.cs",
+              "RelativeToolTip": "E-commerce\\Services\\HotelCategoriesService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAlwA8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T03:19:30.539Z",
+              "WhenOpened": "2026-08-02T16:18:03.777Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CreateController.cs",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\CreateController.cs",
-              "RelativeDocumentMoniker": "E-commerce\\Controllers\\CreateController.cs",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\CreateController.cs",
-              "RelativeToolTip": "E-commerce\\Controllers\\CreateController.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAswD0AAAAzAAAAAAAAAA==",
+              "Title": "HotelCategoriesRepository.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Repositories\\HotelCategoriesRepository.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Repositories\\HotelCategoriesRepository.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Repositories\\HotelCategoriesRepository.cs",
+              "RelativeToolTip": "E-commerce\\Repositories\\HotelCategoriesRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBMAAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:22:49.777Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.json",
-              "RelativeDocumentMoniker": "E-commerce\\appsettings.json",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.json",
-              "RelativeToolTip": "E-commerce\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-15T14:01:57.044Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Program.cs",
-              "RelativeDocumentMoniker": "E-commerce\\Program.cs",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Program.cs",
-              "RelativeToolTip": "E-commerce\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:14:54.614Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "E-CommerceManagement.cs",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Core\\E-CommerceManagement.cs",
-              "RelativeDocumentMoniker": "E-commerce\\Core\\E-CommerceManagement.cs",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Core\\E-CommerceManagement.cs",
-              "RelativeToolTip": "E-commerce\\Core\\E-CommerceManagement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T14:09:51.934Z",
+              "WhenOpened": "2026-08-02T15:57:54.887Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ECommerceData.cs",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\E-CommerceDTO\\ECommerceData.cs",
-              "RelativeDocumentMoniker": "E-commerce\\E-CommerceDTO\\ECommerceData.cs",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\E-CommerceDTO\\ECommerceData.cs",
-              "RelativeToolTip": "E-commerce\\E-CommerceDTO\\ECommerceData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Title": "004_SaveHotelCategories.sql ",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\004_SaveHotelCategories.sql",
+              "RelativeDocumentMoniker": "E-commerce\\scripts\\004_SaveHotelCategories.sql",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\004_SaveHotelCategories.sql",
+              "RelativeToolTip": "E-commerce\\scripts\\004_SaveHotelCategories.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-04T16:04:07.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "001_CreateHotelTable.sql ",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\001_CreateHotelTable.sql",
+              "RelativeDocumentMoniker": "E-commerce\\scripts\\001_CreateHotelTable.sql",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\001_CreateHotelTable.sql",
+              "RelativeToolTip": "E-commerce\\scripts\\001_CreateHotelTable.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-04T16:02:02.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "002_CreateHotelCategories.sql ",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\002_CreateHotelCategories.sql",
+              "RelativeDocumentMoniker": "E-commerce\\scripts\\002_CreateHotelCategories.sql",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\002_CreateHotelCategories.sql",
+              "RelativeToolTip": "E-commerce\\scripts\\002_CreateHotelCategories.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-04T16:55:07.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IHotelCategories.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelCategories.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Interfaces\\IHotelCategories.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelCategories.cs",
+              "RelativeToolTip": "E-commerce\\Interfaces\\IHotelCategories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:51:12.305Z",
+              "WhenOpened": "2026-08-10T17:16:18.62Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "E-commerce",
-              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\E-commerce.csproj",
-              "RelativeDocumentMoniker": "E-commerce\\E-commerce.csproj",
-              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\E-commerce.csproj",
-              "RelativeToolTip": "E-commerce\\E-commerce.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-15T13:58:54.186Z",
+              "Title": "HotelCategoriesController.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\HotelCategoriesController.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Controllers\\HotelCategoriesController.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\HotelCategoriesController.cs",
+              "RelativeToolTip": "E-commerce\\Controllers\\HotelCategoriesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIA9wBYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T16:17:53.084Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "HotelCategoriesDto.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Dto\u0027s\\HotelCategoriesDto.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Dto\u0027s\\HotelCategoriesDto.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Dto\u0027s\\HotelCategoriesDto.cs",
+              "RelativeToolTip": "E-commerce\\Dto\u0027s\\HotelCategoriesDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T17:20:58.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HotelDetailsRepository.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Repositories\\HotelDetailsRepository.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Repositories\\HotelDetailsRepository.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Repositories\\HotelDetailsRepository.cs",
+              "RelativeToolTip": "E-commerce\\Repositories\\HotelDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T16:02:45.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IHotelDetailRepository.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelDetailRepository.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Interfaces\\IHotelDetailRepository.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelDetailRepository.cs",
+              "RelativeToolTip": "E-commerce\\Interfaces\\IHotelDetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T16:03:07.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Program.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Program.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Program.cs",
+              "RelativeToolTip": "E-commerce\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T16:24:36.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "003_SaveHotelDetails.sql ",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\003_SaveHotelDetails.sql",
+              "RelativeDocumentMoniker": "E-commerce\\scripts\\003_SaveHotelDetails.sql",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\scripts\\003_SaveHotelDetails.sql",
+              "RelativeToolTip": "E-commerce\\scripts\\003_SaveHotelDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-05T16:24:28.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.Development.json",
               "RelativeDocumentMoniker": "E-commerce\\appsettings.Development.json",
               "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.Development.json",
               "RelativeToolTip": "E-commerce\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-15T14:02:09.501Z",
+              "WhenOpened": "2026-08-10T17:15:55.799Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HotelDetailsDto.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Dto\u0027s\\HotelDetailsDto.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Dto\u0027s\\HotelDetailsDto.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Dto\u0027s\\HotelDetailsDto.cs",
+              "RelativeToolTip": "E-commerce\\Dto\u0027s\\HotelDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T17:20:57.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HotelController.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\HotelController.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Controllers\\HotelController.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Controllers\\HotelController.cs",
+              "RelativeToolTip": "E-commerce\\Controllers\\HotelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T17:21:05.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HotelDetailsService.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Services\\HotelDetailsService.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Services\\HotelDetailsService.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Services\\HotelDetailsService.cs",
+              "RelativeToolTip": "E-commerce\\Services\\HotelDetailsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T16:54:01.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "E-commerce\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Properties\\launchSettings.json",
+              "RelativeToolTip": "E-commerce\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-10T17:16:10.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.json",
+              "RelativeDocumentMoniker": "E-commerce\\appsettings.json",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\appsettings.json",
+              "RelativeToolTip": "E-commerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-10T17:15:53.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "E-commerce.http",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\E-commerce.http",
+              "RelativeDocumentMoniker": "E-commerce\\E-commerce.http",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\E-commerce.http",
+              "RelativeToolTip": "E-commerce\\E-commerce.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-08-10T17:15:43.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IHotelDetails.cs",
+              "DocumentMoniker": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelDetails.cs",
+              "RelativeDocumentMoniker": "E-commerce\\Interfaces\\IHotelDetails.cs",
+              "ToolTip": "D:\\E-commerce\\E-commerce\\E-commerce\\Interfaces\\IHotelDetails.cs",
+              "RelativeToolTip": "E-commerce\\Interfaces\\IHotelDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T16:02:53.102Z"
             }
           ]
         }
